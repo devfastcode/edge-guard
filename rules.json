@@ -1,0 +1,4 @@
+[
+  {"prefix":"/api","limit":30,"windowMs":60000},
+  {"prefix":"/health","limit":120,"windowMs":60000}
+]
